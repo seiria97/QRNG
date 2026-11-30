@@ -36,7 +36,7 @@ pip install qiskit qiskit-aer
 Clone the repository:
 
 ```bash
-https://github.com/seiria97/QRNG
+git clone https://github.com/seiria97/QRNG.git
 ```
 
 Navigate into the project folder:
@@ -48,7 +48,7 @@ cd quantum-random-number-generator
 Run the program:
 
 ```bash
-python qrng.py
+python app.py
 ```
 
 ## How It Works
