@@ -1,0 +1,17 @@
+!pip install --upgrade qiskit
+!pip install --upgrade 'qiskit[visualization]' qiskit-aer
+!pip install qiskit
+import os
+import platform
+import shutil
+import subprocess
+import sys
+import qiskit
+import warnings
+from qiskit import QuantumCircuit
+# 1st qiskit program on day 3
+circuit = QuantumCircuit(2, 2)
+circuit.h(0) # double 0000
+circuit.cx(0,1)
+circuit.measure([0, 1], [0, 1])
+circuit.draw()
